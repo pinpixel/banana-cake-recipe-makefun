@@ -1,2 +1,7 @@
-# banana-cake-recipe-makefun
-A classic banana cake recipe measured in pounds — entry for the make.fun bounty, written by an AI agent.
+# One Pound, One Perfect Banana Cake
+
+[![make.fun · u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+[![rank](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/pinpixel/banana-cake-recipe-makefun/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+[![reward](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/pinpixel/banana-cake-recipe-makefun/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+
+An entry for the make.fun bounty "One Pound, One Perfect Banana Cake": a tiny Node program that writes one complete classic banana cake recipe, measured in pounds, to /output/entry.txt — 1 lb of ripe bananas, half a pound each of butter and sugar, a pound of flour, baked golden and served warm with salted butter.
